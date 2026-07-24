@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Sri Mookambika Dental Clinic</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-container">
+            <div class="clinic-header">
+  <img src="logo.png.jpeg" alt="Sri Mookambika Dental Clinic Logo" class="logo-img">
+  <h1 class="logo-text">Sri Mookambika Dental Clinic</h1>
+</div>
+            <button class="mobile-toggle" id="mobileMenuBtn">☰</button>
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="treatments.html" class="nav-link">Treatments</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+                <div class="header-buttons">
+                    <a href="tel:+918147259839" class="btn btn-secondary">Call Now</a>
+                    <a href="contact.html" class="btn btn-primary">Book Appointment</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section-padding bg-white">
+            <div class="container">
+                <h2 class="text-center">Contact Us</h2>
+                <p class="text-center mb-4">We'd love to hear from you. Reach out to schedule an appointment or ask us anything about your dental care.</p>
+
+                <div class="grid grid-4 gap-2 mb-4">
+                    <div class="card text-center">
+                        <h3>Phone</h3>
+                        <p><a href="tel:+910000000000">+91 00000 00000</a></p>
+                    </div>
+                    <div class="card text-center">
+                        <h3>Email</h3>
+                        <p><a href="mailto:info@mookambikadental.com">info@mookambikadental.com</a></p>
+                    </div>
+                    <div class="card text-center">
+                        <h3>Address</h3>
+                        <p>Byndoor, Karnataka</p>
+                    </div>
+                    <div class="card text-center">
+                        <h3>Working Hours</h3>
+                        <p>Mon – Sat: 9:00 AM - 7:00 PM<br>Sunday: Closed</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-2 gap-2">
+                    <div>
+                        <h3>Send Us A Message</h3>
+                        <form id="contactForm" onsubmit="handleFormSubmit(event)">
+                            <div class="form-group">
+                                <label for="fullName">Full Name</label>
+                                <input type="text" id="fullName" required class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" required class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" rows="4" class="form-control"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Book Appointment</button>
+                        </form>
+                    </div>
+                    <div>
+                        <h3>Location Map</h3>
+                        <div class="map-container">
+                            <iframe src="https://maps.google.com/maps?q=Byndoor,Karnataka&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container grid grid-4 gap-2 mb-3">
+            <div>
+                <h3>Sri Mookambika Dental Clinic</h3>
+                <p>Your Trusted Dental Care Partner in Byndoor. Healthy smiles begin with expert dental care.</p>
+                <p><strong>Address:</strong> Byndoor, Karnataka</p>
+            </div>
+            <div>
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="treatments.html">Treatments</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Services</h3>
+                <ul class="footer-links">
+                    <li><a href="treatments.html">General Dentistry</a></li>
+                    <li><a href="treatments.html">Root Canal</a></li>
+                    <li><a href="treatments.html">Teeth Cleaning</a></li>
+                    <li><a href="treatments.html">Cosmetic Dentistry</a></li>
+                    <li><a href="treatments.html">Pediatric Dentistry</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Contact & Social</h3>
+                <p>Phone: +91 00000 00000</p>
+                <p>Email: info@mookambikadental.com</p>
+                <div class="social-links">
+                    <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">WhatsApp</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <div class="container">
+                <p>&copy; <span id="year">2026</span> Sri Mookambika Dental Clinic. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
