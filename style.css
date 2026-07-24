@@ -1,6 +1,4 @@
-/* ==========================================
-   COLOR PALETTE & DESIGN TOKENS
-   ========================================== */
+/* COLOR PALETTE & DESIGN TOKENS */
 :root {
     --primary-color: #086FB0;   /* Dental Blue */
     --secondary-color: #FFFFFF; /* White */
@@ -10,9 +8,7 @@
     --font-family: 'Poppins', sans-serif;
 }
 
-/* ==========================================
-   GLOBAL & RESET STYLES
-   ========================================== */
+/* GLOBAL & RESET STYLES */
 * {
     box-sizing: border-box;
     margin: 0;
@@ -28,9 +24,7 @@ body {
     font-weight: 400;
 }
 
-/* ==========================================
-   TYPOGRAPHY
-   ========================================== */
+/* TYPOGRAPHY */
 h1 {
     font-size: 48px;
     font-weight: 700;
@@ -77,9 +71,7 @@ a:hover {
     color: var(--accent-color);
 }
 
-/* ==========================================
-   HEADER & LOGO
-   ========================================== */
+/* SITE HEADER */
 .site-header {
     position: sticky;
     top: 0;
@@ -149,9 +141,7 @@ a:hover {
     color: var(--primary-color);
 }
 
-/* ==========================================
-   LAYOUT HELPERS
-   ========================================== */
+/* CONTAINER */
 .container {
     width: 90%;
     max-width: 1200px;
@@ -186,9 +176,7 @@ a:hover {
 .grid-3 { grid-template-columns: repeat(3, 1fr); }
 .grid-4 { grid-template-columns: repeat(4, 1fr); }
 
-/* ==========================================
-   SLIDER COMPONENT
-   ========================================== */
+/* SLIDER */
 .slider {
     width: 100%;
     height: 90vh;
@@ -249,9 +237,7 @@ a:hover {
     transform: translateY(-50%) scale(0.95);
 }
 
-/* ==========================================
-   BUTTONS & CONTROLS
-   ========================================== */
+/* BUTTONS */
 .btn {
     display: inline-block;
     padding: 10px 22px;
@@ -296,9 +282,7 @@ a:hover {
     color: var(--accent-color);
 }
 
-/* ==========================================
-   PAGE SECTIONS & HERO
-   ========================================== */
+/* PAGE SECTIONS */
 .page-section {
     display: none;
 }
@@ -337,9 +321,7 @@ a:hover {
     color: var(--secondary-color);
 }
 
-/* ==========================================
-   CARDS & SERVICES
-   ========================================== */
+/* CARD STYLES */
 .card {
     background-color: #ffffff;
     border-radius: 10px;
@@ -379,9 +361,7 @@ a:hover {
     height: auto;
 }
 
-/* ==========================================
-   GALLERY SECTION
-   ========================================== */
+/* GALLERY SECTION */
 .gallery-section {
     text-align: center;
     padding: 40px 20px;
@@ -466,9 +446,9 @@ a:hover {
     text-align: center;
 }
 
-/* ==========================================
+/*
    CONTACT FORM & MAP
-   ========================================== */
+   */
 .form-group {
     margin-bottom: 15px;
 }
@@ -500,9 +480,9 @@ a:hover {
     display: block;
 }
 
-/* ==========================================
+/* 
    FOOTER
-   ========================================== */
+    */
 .site-footer {
     background-color: var(--text-color);
     color: var(--secondary-color);
@@ -536,9 +516,9 @@ a:hover {
     font-size: 14px;
 }
 
-/* ==========================================
+/*
    MEDIA QUERIES (RESPONSIVE DESIGN)
-   ========================================== */
+    */
 @media (max-width: 992px) {
     h1 { font-size: 34px; }
     h2 { font-size: 30px; }
